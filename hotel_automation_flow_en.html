@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Room Availability Automation System</title>
+  <link rel="stylesheet" href="hotel_automation_style_en.css">
+</head>
+
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <h1>🔄 Hotel Room Availability Automation System</h1>
+      <p class="subtitle">Daily Hotel Room Availability Automation</p>
+    </header>
+
+    <!-- Flow Steps -->
+    <div class="flow-container">
+      <!-- Step 1 -->
+      <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <h2>📧 Receiving Hotel Data</h2>
+          <p>Hotels send <strong>daily Excel files</strong> via email containing:</p>
+          <ul>
+            <li>Available rooms</li>
+            <li>Closed rooms</li>
+            <li>Each hotel uses a different format (colors – numbers – text)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="arrow">↓</div>
+
+      <!-- Step 2 -->
+      <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <h2>📥 Automated Email Collection</h2>
+          <p>The system automatically:</p>
+          <ul>
+            <li>Monitors the company email inbox</li>
+            <li>Identifies hotel emails</li>
+            <li>Downloads Excel attachments automatically</li>
+          </ul>
+          <div class="highlight">➡️ No manual intervention required</div>
+        </div>
+      </div>
+
+      <div class="arrow">↓</div>
+
+      <!-- Step 3 -->
+      <div class="step">
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <h2>💾 Secure File Storage</h2>
+          <p>All received files are:</p>
+          <ul>
+            <li>Stored by date</li>
+            <li>Kept in their original format</li>
+          </ul>
+          <p class="benefit">This ensures full traceability and easy audit or review when needed</p>
+        </div>
+      </div>
+
+      <div class="arrow">↓</div>
+
+      <!-- Step 4 -->
+      <div class="step highlight-step">
+        <div class="step-number">4</div>
+        <div class="step-content">
+          <h2>🤖 Data Standardization (Smart Processing)</h2>
+          <p>The system analyzes each Excel file and:</p>
+          <ul>
+            <li>Understands different formats</li>
+            <li>Interprets colors, numbers, or labels</li>
+            <li>Converts all data into one unified structure</li>
+          </ul>
+          <div class="data-box">
+            <strong>Standardized data includes:</strong>
+            <ul>
+              <li>Hotel name</li>
+              <li>Room name</li>
+              <li>Date</li>
+              <li>Room status (Open / Closed)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="arrow">↓</div>
+
+      <!-- Step 5 -->
+      <div class="step">
+        <div class="step-number">5</div>
+        <div class="step-content">
+          <h2>🔗 Room Code Mapping</h2>
+          <p>Room data is matched with the internal master room list</p>
+          <ul>
+            <li>Each room is linked to its official system room code</li>
+            <li>Any unmatched rooms are flagged for review</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="arrow">↓</div>
+
+      <!-- Step 6 -->
+      <div class="step">
+        <div class="step-number">6</div>
+        <div class="step-content">
+          <h2>📊 Daily Inventory Snapshot</h2>
+          <p>A daily snapshot is saved containing:</p>
+          <ul>
+            <li>Hotel</li>
+            <li>Room code</li>
+            <li>Room status</li>
+            <li>Date</li>
+          </ul>
+          <p class="benefit">This creates a complete historical record</p>
+        </div>
+      </div>
+
+      <div class="arrow">↓</div>
+
+      <!-- Step 7 -->
+      <div class="step highlight-step">
+        <div class="step-number">7</div>
+        <div class="step-content">
+          <h2>🔄 Change Detection</h2>
+          <p>The system compares:</p>
+          <div class="comparison-box">
+            <div class="compare-item">
+              <strong>Yesterday's Room Status</strong>
+            </div>
+            <div class="vs">VS</div>
+            <div class="compare-item">
+              <strong>Today's Room Status</strong>
+            </div>
+          </div>
+          <p>And automatically identifies:</p>
+          <ul>
+            <li class="closed">Rooms that were <strong>open and became closed</strong></li>
+            <li class="opened">Rooms that were <strong>closed and became open</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="arrow">↓</div>
+
+      <!-- Step 8 -->
+      <div class="step">
+        <div class="step-number">8</div>
+        <div class="step-content">
+          <h2>📝 Report Generation</h2>
+          <p>Two clear reports are generated daily:</p>
+          <div class="reports-grid">
+            <div class="report-card closed-report">
+              <h3>Report 1</h3>
+              <p>Rooms Closed Today</p>
+            </div>
+            <div class="report-card opened-report">
+              <h3>Report 2</h3>
+              <p>Rooms Opened Today</p>
+            </div>
+          </div>
+          <p class="benefit">Reports are well-formatted, grouped by hotel, and easy to review</p>
+        </div>
+      </div>
+
+      <div class="arrow">↓</div>
+
+      <!-- Step 9 -->
+      <div class="step">
+        <div class="step-number">9</div>
+        <div class="step-content">
+          <h2>📤 Automatic Report Delivery</h2>
+          <p>The final reports are:</p>
+          <ul>
+            <li>Sent automatically via email</li>
+            <li>Delivered to the operations team</li>
+            <li>Daily with no manual follow-up required</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

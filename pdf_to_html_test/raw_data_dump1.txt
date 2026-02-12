@@ -1,0 +1,100 @@
+--- EXTRACTED DATA OBJECT (Python List of Lists) ---
+Source PDF: D:\Z-programs\jupyter\pdf_to_html_test\uploads\Anantara Desaru  - ADES_Stop Sell Chart as of 04 February 2026.pdf
+Total Pages: 1
+
+pages_data = 
+[[[[{'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': 'Stop Sell Chart'},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': '2 3'},
+    {'bg_color': None, 'text': 'Closed MLOS 2 MLOS 3'},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': '2 3'},
+    {'bg_color': None,
+     'text': 'Closed - New Additional Dates MLOS 2 - New Additional Dates MLOS 3 - New Additional Dates'},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': '#ff99ff', 'text': ''},
+    {'bg_color': None, 'text': 'Closed Date for Departure Re-open'},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': 'Closed Tactical and EBO'},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': 'Issued on 04 February 2026'},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': None, 'text': ''}],
+   [{'bg_color': None,
+     'text': 'Deluxe Garden Balcony Room Executive Garden Terrace Room Executive Sunrise Sea Facing Balcony Room '
+             'Executive Sunrise Sea Facing Terrace Room Executive Sea View Balcony Room Anantara Sea View Suite Family '
+             'Garden Balcony Room Family Sea View Balcony Room One Bedroom Lagoon Pool Villa Two Bedroom Lagoon Pool '
+             'Villa Three Bedroom Residence Three Bedroom Beach Residence Four Bedroom Residence Four Bedroom Beach '
+             'Residence Deluxe Garden Balcony Room Executive Garden Terrace Room Executive Sunrise Sea Facing Balcony '
+             'Room Executive Sunrise Sea Facing Terrace Room Executive Sea View Balcony Room Anantara Sea View Suite '
+             'Family Garden Balcony Room Family Sea View Balcony Room One Bedroom Lagoon Pool Villa Two Bedroom Lagoon '
+             'Pool Villa Three Bedroom Residence Three Bedroom Beach Residence Four Bedroom Residence Four Bedroom '
+             'Beach Residence Deluxe Garden Balcony Room Executive Garden Terrace Room Executive Sunrise Sea Facing '
+             'Balcony Room Executive Sunrise Sea Facing Terrace Room Executive Sea View Balcony Room Anantara Sea View '
+             'Suite Family Garden Balcony Room Family Sea View Balcony Room One Bedroom Lagoon Pool Villa Two Bedroom '
+             'Lagoon Pool Villa Three Bedroom Residence Three Bedroom Beach Residence Four Bedroom Residence Four '
+             'Bedroom Beach Residence Deluxe Garden Balcony Room Executive Garden Terrace Room Executive Sunrise Sea '
+             'Facing Balcony Room Executive Sunrise Sea Facing Terrace Room Executive Sea View Balcony Room Anantara '
+             'Sea View Suite Family Garden Balcony Room Family Sea View Balcony Room One Bedroom Lagoon Pool Villa Two '
+             'Bedroom Lagoon Pool Villa Three Bedroom Residence Three Bedroom Beach Residence Four Bedroom Residence '
+             'Four Bedroom Beach Residence Deluxe Garden Balcony Room Executive Garden Terrace Room Executive Sunrise '
+             'Sea Facing Balcony Room Executive Sunrise Sea Facing Terrace Room Executive Sea View Balcony Room '
+             'Anantara Sea View Suite Family Garden Balcony Room Family Sea View Balcony Room One Bedroom Lagoon Pool '
+             'Villa Two Bedroom Lagoon Pool Villa Three Bedroom Residence Three Bedroom Beach Residence Four Bedroom '
+             'Residence Four Bedroom Beach Residence Deluxe Garden Balcony Room Executive Garden Terrace Room '
+             'Executive Sunrise Sea Facing Balcony Room Executive Sunrise Sea Facing Terrace Room Executive Sea View '
+             'Balcony Room Anantara Sea View Suite Family Garden Balcony Room Family Sea View Balcony Room One Bedroom '
+             'Lagoon Pool Villa Two Bedroom Lagoon Pool Villa'},
+    {'bg_color': None, 'text': ''},
+    {'bg_color': '#fff1cc', 'text': 'JANUARY 2026 FEBRUARY 2026 MARCH 2026 APRIL 2026 MAY 2026 JUNE 2026'},
+    {'bg_color': '#fff1cc', 'text': '1 1 1 1 1 1'},
+    {'bg_color': '#fff1cc', 'text': '2 2 2 2 2 2'},
+    {'bg_color': '#fff1cc', 'text': '3 3 3 3 3 3'},
+    {'bg_color': '#fff1cc', 'text': '4 4 4 4 4 4'},
+    {'bg_color': '#fff1cc', 'text': '5 5 5 5 5 5'},
+    {'bg_color': '#fff1cc', 'text': '6 6 6 6 6 6'},
+    {'bg_color': '#fff1cc', 'text': '7 7 7 7 7 7'},
+    {'bg_color': '#fff1cc', 'text': '8 8 8 8 8 8'},
+    {'bg_color': '#fff1cc', 'text': '3 4 9 9 9 9 9 9'},
+    {'bg_color': '#fff1cc', 'text': 'MLOS 3 MLOS 4 10 10 10 10 10 10'},
+    {'bg_color': '#fff1cc', 'text': '11 11 11 11 11 11'},
+    {'bg_color': '#fff1cc', 'text': '3 4 *** MLOS : Minimum length of stay 12 12 12 12 12 12'},
+    {'bg_color': None, 'text': 'MLOS 3 - New Additional Dates MLOS 4 - New Additional Dates'},
+    {'bg_color': '#fff1cc', 'text': '13 13 13 13 13 13'},
+    {'bg_color': '#fff1cc', 'text': '14 14 14 14 14 14'},
+    {'bg_color': '#fff1cc', 'text': '15 15 15 15 15 15'},
+    {'bg_color': '#fff1cc', 'text': '16 16 16 16 16 16'},
+    {'bg_color': '#fff1cc', 'text': '17 17 17 17 17 17'},
+    {'bg_color': '#fff1cc', 'text': '18 18 18 18 18 18'},
+    {'bg_color': '#fff1cc', 'text': '19 19 19 19 19 19'},
+    {'bg_color': '#fff1cc', 'text': '20 20 20 20 20 20'},
+    {'bg_color': '#fff1cc', 'text': '21 21 21 21 21 21'},
+    {'bg_color': '#fff1cc', 'text': '22 22 22 22 22 22'},
+    {'bg_color': '#fff1cc', 'text': '23 23 23 23 23 23'},
+    {'bg_color': '#fff1cc', 'text': '24 24 24 24 24 24'},
+    {'bg_color': '#fff1cc', 'text': '25 25 25 25 25 25'},
+    {'bg_color': '#fff1cc', 'text': '26 26 26 26 26 26'},
+    {'bg_color': '#fff1cc', 'text': '27 27 27 27 27 27'},
+    {'bg_color': '#fff1cc', 'text': '28 28 28 28 28 28'},
+    {'bg_color': '#fff1cc', 'text': '29 29 29 29 29 29'},
+    {'bg_color': '#fff1cc', 'text': '30 30 30 30 30 30'},
+    {'bg_color': '#fff1cc', 'text': '31 31 31 31 31 31'}]]]]

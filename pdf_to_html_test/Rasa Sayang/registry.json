@@ -1,0 +1,34 @@
+[
+  {
+    "snapshot_id": "Snapshot_20260212_170054_raw_data_dump7",
+    "timestamp": "2026-02-12T17:00:54.941812",
+    "original_file": "raw_data_dump7.json",
+    "start_date": "02-2026",
+    "months_count": 4,
+    "path": "D:\\Z-programs\\jupyter\\pdf_to_html_test\\Rasa Sayang\\Snapshots\\Snapshot_20260212_170054_raw_data_dump7"
+  },
+  {
+    "snapshot_id": "Snapshot_20260212_170126_raw_data_dump8",
+    "timestamp": "2026-02-12T17:01:26.642649",
+    "original_file": "raw_data_dump8.json",
+    "start_date": "02-2026",
+    "months_count": 5,
+    "path": "D:\\Z-programs\\jupyter\\pdf_to_html_test\\Rasa Sayang\\Snapshots\\Snapshot_20260212_170126_raw_data_dump8"
+  },
+  {
+    "snapshot_id": "Snapshot_20260212_170721_raw_data_dump8",
+    "timestamp": "2026-02-12T17:07:21.545612",
+    "original_file": "raw_data_dump8.json",
+    "start_date": "01-2026",
+    "months_count": 5,
+    "path": "D:\\Z-programs\\jupyter\\pdf_to_html_test\\Rasa Sayang\\Snapshots\\Snapshot_20260212_170721_raw_data_dump8"
+  },
+  {
+    "snapshot_id": "Snapshot_20260212_170744_raw_data_dump7",
+    "timestamp": "2026-02-12T17:07:44.164336",
+    "original_file": "raw_data_dump7.json",
+    "start_date": "02-2026",
+    "months_count": 4,
+    "path": "D:\\Z-programs\\jupyter\\pdf_to_html_test\\Rasa Sayang\\Snapshots\\Snapshot_20260212_170744_raw_data_dump7"
+  }
+]

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Stop Sale Automation</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    .container {
+      max_width: 1000px;
+      margin: 50px auto;
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    h1,
+    h2,
+    h3 {
+      color: #2c3e50;
+      text-align: center;
+    }
+
+    .grid-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid #eee;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    label {
+      margin-bottom: 5px;
+      font-weight: 500;
+      display: block;
+    }
+
+    select,
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+
+    .file-upload-wrapper {
+      border: 2px dashed #3498db;
+      padding: 20px;
+      text-align: center;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #f9fcff;
+    }
+
+    .file-upload-wrapper:hover {
+      background: #eef6fc;
+    }
+
+    button {
+      background-color: #27ae60;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      width: 100%;
+    }
+
+    button:hover {
+      background-color: #219150;
+    }
+
+    button:disabled {
+      background-color: #ccc;
+      cursor: not-allowed;
+    }
+
+    /* History Table */
+    .history-list {
+      max-height: 300px;
+      overflow-y: auto;
+      text-align: left;
+    }
+
+    .history-item {
+      margin-bottom: 8px;
+      padding: 8px;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .history-item:last-child {
+      border-bottom: none;
+    }
+
+    .badge {
+      background: #3498db;
+      color: white;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 12px;
+    }
+
+    /* Comparison Table */
+    .comparison-result {
+      margin-top: 30px;
+    }
+
+    table.comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    table.comparison-table th {
+      background-color: #f8f9fa;
+      border: 1px solid #dee2e6;
+      padding: 12px;
+      text-align: left;
+    }
+
+    table.comparison-table td {
+      border: 1px solid #dee2e6;
+      padding: 10px;
+    }
+
+    table.comparison-table tr:nth-child(even) {
+      background-color: #f8f9fa;
+    }
+
+    .flash-success {
+      background: #d4edda;
+      color: #155724;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+    }
+
+    .flash-error {
+      background: #f8d7da;
+      color: #721c24;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Stop Sales Automation Hub</h1>
+
+    <!-- Flash Messages -->
+    {% with messages = get_flashed_messages() %}
+    {% if messages %}
+    {% for message in messages %}
+    <div class="flash-success">{{ message }}</div>
+    {% endfor %}
+    {% endif %}
+    {% endwith %}
+
+    <div class="grid-layout">
+      <!-- Left: Upload Section -->
+      <div class="card">
+        <h3>📤 Upload New File</h3>
+        <form method="post" enctype="multipart/form-data">
+          <div>
+            <label for="hotel_id">Select Hotel</label>
+            <select name="hotel_id" id="hotel_id" onchange="handleHotelChange(this)">
+              <option value="">-- Choose Hotel --</option>
+              {% for hotel in hotels %}
+              <option value="{{ hotel['id'] }}">{{ hotel['name'] }}</option>
+              {% endfor %}
+              <option value="new">+ Add New Hotel</option>
+            </select>
+          </div>
+
+          <div id="new_hotel_group" class="hidden">
+            <label>New Hotel Name</label>
+            <input type="text" name="new_hotel_name" placeholder="Enter Name">
+          </div>
+
+          <div class="file-upload-wrapper" onclick="document.getElementById('pdf_file').click()">
+            <span id="file-label">Click to Upload PDF</span>
+            <input type="file" name="pdf_file" id="pdf_file" style="display:none"
+              onchange="document.getElementById('file-label').textContent = this.files[0].name">
+          </div>
+
+          <button type="submit">Process & Save</button>
+        </form>
+      </div>
+
+      <!-- Right: History & Compare -->
+      <div class="card">
+        <h3>📜 Version History</h3>
+        <p style="font-size: 13px; color: #666; margin-top: -10px;">Select exactly 2 versions to compare.</p>
+
+        <div id="history-loading" class="hidden">Loading history...</div>
+        <div id="history-container" class="history-list">
+          <p style="color: #999; text-align: center; margin-top: 50px;">Select a hotel to view history.</p>
+        </div>
+
+        <button id="compare-btn" style="margin-top: 15px; background-color: #2980b9;" onclick="compareSnapshots()"
+          disabled>Compare Selected (0/2)</button>
+      </div>
+    </div>
+
+    <!-- Comparison Result -->
+    <div id="comparison-section" class="comparison-result hidden">
+      <h2>📊 Comparison Result</h2>
+      <div id="comparison-content"></div>
+    </div>
+
+    <!-- Preview Section -->
+    {% if html_content %}
+    <div class="card" style="margin-top: 30px;">
+      <h3>👁️ Extracted Data Preview</h3>
+      <div style="overflow-x: auto; border: 1px solid #eee; padding: 15px;">
+        {{ html_content | safe }}
+      </div>
+    </div>
+    {% endif %}
+
+  </div>
+
+  <script>
+    let currentHotelId = null;
+    let selectedSnapshots = [];
+
+    function handleHotelChange(select) {
+      const val = select.value;
+      const newGroup = document.getElementById('new_hotel_group');
+
+      if (val === 'new') {
+        newGroup.style.display = 'block';
+        currentHotelId = null;
+        document.getElementById('history-container').innerHTML = '<p>New hotel has no history.</p>';
+      } else if (val) {
+        newGroup.style.display = 'none';
+        currentHotelId = val;
+        loadHistory(val);
+      } else {
+        newGroup.style.display = 'none';
+        currentHotelId = null;
+        document.getElementById('history-container').innerHTML = '';
+      }
+    }
+
+    async function loadHistory(hotelId) {
+      const container = document.getElementById('history-container');
+      container.innerHTML = 'Thinking...';
+
+      try {
+        const response = await fetch(`/history/${hotelId}`);
+        const data = await response.json();
+
+        if (data.length === 0) {
+          container.innerHTML = '<p>No snapshots found.</p>';
+          return;
+        }
+
+        let html = '';
+        data.forEach(snap => {
+          html += `
+                        <div class="history-item">
+                            <div>
+                                <strong>ID: ${snap.id}</strong><br>
+                                <span style="font-size: 12px; color: #777;">${snap.upload_date}</span>
+                            </div>
+                            <input type="checkbox" value="${snap.id}" onchange="toggleSelection(this)">
+                        </div>
+                    `;
+        });
+        container.innerHTML = html;
+        selectedSnapshots = [];
+        updateCompareButton();
+
+      } catch (err) {
+        container.innerHTML = 'Error loading history.';
+        console.error(err);
+      }
+    }
+
+    function toggleSelection(checkbox) {
+      const id = parseInt(checkbox.value);
+
+      if (checkbox.checked) {
+        if (selectedSnapshots.length >= 2) {
+          checkbox.checked = false;
+          alert("You can only compare 2 versions at a time.");
+          return;
+        }
+        selectedSnapshots.push(id);
+      } else {
+        selectedSnapshots = selectedSnapshots.filter(sid => sid !== id);
+      }
+      updateCompareButton();
+    }
+
+    function updateCompareButton() {
+      const btn = document.getElementById('compare-btn');
+      btn.textContent = `Compare Selected (${selectedSnapshots.length}/2)`;
+      btn.disabled = selectedSnapshots.length !== 2;
+    }
+
+    async function compareSnapshots() {
+      if (selectedSnapshots.length !== 2) return;
+
+      // Determine New vs Old (Higher ID is usually newer)
+      const id1 = selectedSnapshots[0];
+      const id2 = selectedSnapshots[1];
+      const newId = Math.max(id1, id2);
+      const oldId = Math.min(id1, id2);
+
+      const content = document.getElementById('comparison-content');
+      const section = document.getElementById('comparison-section');
+      section.classList.remove('hidden');
+      content.innerHTML = 'Running comparison...';
+
+      try {
+        const response = await fetch('/compare', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ old_id: oldId, new_id: newId })
+        });
+
+        const result = await response.json();
+
+        if (result.error) {
+          content.innerHTML = `<p class="flash-error">Error: ${result.error}</p>`;
+        } else {
+          content.innerHTML = result.html;
+        }
+
+      } catch (err) {
+        content.innerHTML = '<p>Comparison failed.</p>';
+        console.error(err);
+      }
+    }
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,129 @@
+﻿Date,Task Title,Category,Description,time,Status,range time,Notes
+2026-01-05 00:00:00,SimpleChatController Analysis,Backend,Analyze SimpleChatController.php messages method logic and pagination implementation,45,Completed,09:00-10:30,
+2026-01-05 00:00:00,Chat Frontend Structure Analysis,Frontend,Analyze index.blade.php HTML structure and inline JavaScript for chat interface,45,Completed,10:30-12:00,
+2026-01-05 00:00:00,Global Chat JS Investigation,Frontend,Analyze global-chat.js pagination and scroll observer logic implementation,65,Completed,13:00-15:00,
+2026-01-05 00:00:00,Observer Issue Root Cause Analysis,Debugging,Identify why observer requests wrong page or fails to trigger updates,45,Completed,15:00-16:30,
+2026-01-05 00:00:00,Sentinel URL Fix Implementation,Bug Fix,Fix sentinel URL generation in index.blade.php for proper pagination,45,Completed,16:30-18:00,
+2026-01-06 00:00:00,Existing Gifts Module Analysis,Analysis,Comprehensive analysis of current Gifts module structure and functionality,65,Completed,09:00-11:00,
+2026-01-06 00:00:00,Database Schema Design,Architecture,Design database structure for gift_requests and gift_request_items tables,65,Completed,11:00-13:00,
+2026-01-06 00:00:00,UI/UX Flow Planning,Design,Plan user interface flow for shopping cart and request management,45,Completed,14:00-15:30,
+2026-01-06 00:00:00,Business Logic Documentation,Documentation,Document workflow logic for requests approvals and inventory updates,45,Completed,15:30-17:00,
+2026-01-06 00:00:00,Design Refinement Advanced Features,Planning,Refine design with bundles visual tracking and smart suggestions,30,Completed,17:00-18:00,
+2026-01-07 00:00:00,Gift Requests Migration Creation,Backend,Create migration for gift_requests table with all required fields,45,Completed,09:00-10:30,
+2026-01-07 00:00:00,Gift Request Items Migration,Backend,Create migration for gift_request_items table with relationships,45,Completed,10:30-12:00,
+2026-01-07 00:00:00,GiftRequest Model Development,Backend,Create GiftRequest model with relationships and business logic,45,Completed,13:00-14:30,
+2026-01-07 00:00:00,GiftRequestItem Model Development,Backend,Create GiftRequestItem model with gift relationship and status handling,45,Completed,14:30-16:00,
+2026-01-07 00:00:00,Permissions Seeder Update,Backend,Update PermissionsSeeder with new gift request permissions,30,Completed,16:00-17:00,
+2026-01-07 00:00:00,Database Testing Validation,Testing,Test migrations and model relationships,30,Completed,17:00-18:00,
+2026-01-08 00:00:00,GiftRequestController Store Method,Backend,Implement store method for creating new gift requests with validation,65,Completed,09:00-11:00,
+2026-01-08 00:00:00,GiftRequestController Index Method,Backend,Implement index method for listing requests with filters,45,Completed,11:00-12:30,
+2026-01-08 00:00:00,GiftRequestController Show Method,Backend,Implement show method for viewing request details,30,Completed,13:00-14:00,
+2026-01-08 00:00:00,GiftRequestController Update Status,Backend,Implement update status method for approvals and rejections,45,Completed,14:00-15:30,
+2026-01-08 00:00:00,Routes Configuration,Backend,Define routes for checkout my-requests and admin-requests,30,Completed,15:30-16:30,
+2026-01-08 00:00:00,API Testing Validation,Testing,Test all controller methods and routes,35,Completed,16:30-17:30,
+2026-01-09 00:00:00,Shopping Cart UI Development,Frontend,Implement floating cart button and modal in gifts index,65,Completed,09:00-11:00,
+2026-01-09 00:00:00,Cart JavaScript Logic,Frontend,Implement add remove items quantity updates and local storage,65,Completed,11:00-13:00,
+2026-01-09 00:00:00,Checkout Form Creation,Frontend,Create checkout form with event type selection and notes,45,Completed,14:00-15:30,
+2026-01-09 00:00:00,My Requests Page Employee View,Frontend,Create page for employees to view their request history,45,Completed,15:30-17:00,
+2026-01-09 00:00:00,UI Styling Responsiveness,Frontend,Style all components and ensure mobile responsiveness,30,Completed,17:00-18:00,
+2026-01-10 00:00:00,Manage Requests Page Admin View,Frontend,Create admin page for viewing all gift requests,65,Completed,09:00-11:00,
+2026-01-10 00:00:00,Approval Interface Development,Frontend,Implement approve reject buttons and bulk actions,45,Completed,11:00-12:30,
+2026-01-10 00:00:00,Request Details Modal,Frontend,Create detailed view modal for reviewing individual requests,45,Completed,13:00-14:30,
+2026-01-10 00:00:00,Status Update Logic,Frontend,Implement JavaScript for handling status changes and notifications,45,Completed,14:30-16:00,
+2026-01-10 00:00:00,Admin Dashboard Integration,Frontend,Integrate request management into admin dashboard,45,Completed,16:00-17:30,
+2026-01-11 00:00:00,Employee Flow Testing,Testing,Test complete employee flow browse cart checkout view requests,65,Completed,09:00-11:00,
+2026-01-11 00:00:00,Admin Approval Flow Testing,Testing,Test admin review approve reject and partial approval flows,65,Completed,11:00-13:00,
+2026-01-11 00:00:00,Inventory Integration Testing,Testing,Test stock deduction reservation system and conflict handling,45,Completed,14:00-15:30,
+2026-01-11 00:00:00,Edge Cases Bug Fixes,Testing,Test race conditions expired reservations and partial availability,45,Completed,15:30-17:00,
+2026-01-11 00:00:00,Documentation Handover,Documentation,Create user guide and technical documentation,30,Completed,17:00-18:00,
+2026-01-11 00:00:00,Zoho Desk Core Integration,Zoho Integration,"Zoho Desk integration including authentication, APIs, syncing, and system setup",285,Completed,600,
+2026-01-11 00:00:00,Ticket Management System,Ticket Management,"Ticket listing, filtering, detailed views, conversations, and workflow handling",190,Completed,420,
+2026-01-11 00:00:00,User Performance Dashboard,Dashboard & Analytics,"Agent statistics, response time tracking, and performance monitoring",155,Completed,360,
+2026-01-11 00:00:00,Gamification & Rankings,Dashboard & Analytics,"Leaderboards, achievements, and basic gamification logic",95,Completed,240,
+2026-01-11 00:00:00,Data Visualization,Dashboard & Analytics,Charts and visual insights for tickets and agent performance,80,Completed,180,
+2026-01-11 00:00:00,System Optimization & Stability,System Optimization,"API health checks, token refresh validation, performance tuning",110,Completed,240,
+2026-01-11 00:00:00,User & Permission Mapping,Zoho Integration,User-role mapping between Zoho Desk and internal system,65,Completed,150,
+2026-01-11 00:00:00,UX Improvements,UX & UI,UI/UX refinements including offcanvas views and usability tweaks,65,Completed,150,
+2026-01-11 00:00:00,Mobile Responsiveness,UX & UI,Mobile and tablet compatibility adjustments,95,Completed,120,
+2026-01-11 00:00:00,Documentation & Handover,Documentation,Technical documentation and knowledge transfer for system usage,190,Completed,240,
+14/01/2026,Project Setup & Config,Backend,"Initialize Next.js project, install dependencies, configure Google Service Accounts",125,Completed,09:00-11:00,Includes environment variables setup
+14/01/2026,Frontend Logic - Multi-step Form,Frontend,Build bilingual form with validation and state management (AR/EN),190,Completed,11:00-14:00,Manage RTL and LTR layout switching
+14/01/2026,Backend API Route,Backend,"Create API endpoints for survey submission, handle dynamic columns in Google Sheets",190,Completed,15:00-18:00,Ensure proper error handling
+15/01/2026,UI/UX Design & 3D Effects,Frontend,"Implement 3D backgrounds, Glassmorphism, animations, responsive layout",190,Completed,09:00-12:00,Includes RTL styling adjustments
+15/01/2026,Testing & Fixes,QA,"Test all scenarios, fix rounding issues, ensure secure Google Sheets access",125,Completed,12:00-14:00,Verify frontend-backend integration
+15/01/2026,Looker Studio Data Prep,Analytics,"Prepare survey data for dashboard integration, verify fields and metrics",65,Completed,14:00-15:00,Check calculations for Overall_Satisfaction_%
+2026-01-05 00:00:00,Project Architecture Planning,Planning,"Define tech stack, system architecture, and high-level data flow",95,Completed,09:00-10:30,Foundation planning
+2026-01-05 00:00:00,Database Schema Design,Backend,"Design subscriptions, categories, activity_logs schema and relations",95,Completed,10:30-12:00,Includes future extensibility
+2026-01-05 00:00:00,UI Wireframes & UX Flow,Design,"Create dashboard, subscriptions, and side-peek UX wireframes",95,Completed,13:00-14:30,Notion-inspired layout
+2026-01-05 00:00:00,API Endpoints Documentation,Backend,"Document CRUD, analytics, reminders, and admin endpoints",65,Completed,14:30-15:30,Used later for implementation
+2026-01-05 00:00:00,Project Initialization,Backend,"Initialize Laravel project, install Breeze, Tailwind, Alpine.js",95,Completed,15:30-17:00,Base project ready
+2026-01-05 00:00:00,Environment Configuration,Backend,"Setup .env, database, mail, and Microsoft Graph placeholders",65,Completed,17:00-18:00,Local dev ready
+2026-02-05 00:00:00,Subscriptions CRUD Backend,Backend,"Implement create, update, delete, archive subscription logic",190,Completed,09:00-12:00,Core business logic
+2026-02-05 00:00:00,Subscriptions UI,Frontend,Build subscriptions index UI and cards grid,125,Completed,12:00-14:00,Dark theme applied
+2026-02-05 00:00:00,Categories Management,Backend,"Add categories model, relations, and filters",65,Completed,14:00-15:00,Used in dashboard
+2026-02-05 00:00:00,Currency Selection Logic,Backend,Add per-subscription currency handling,65,Completed,15:00-16:00,Prepares conversion phase
+2026-03-05 00:00:00,Dashboard Base Implementation,Frontend,Build dashboard layout and widgets placeholders,125,Completed,09:00-11:00,Analytics-ready
+2026-03-05 00:00:00,Spending Calculations Logic,Backend,Calculate monthly and yearly subscription costs,125,Completed,11:00-13:00,Accurate rounding handled
+2026-03-05 00:00:00,Spending Charts Integration,Frontend,Integrate Chart.js spending and category charts,125,Completed,14:00-16:00,Interactive charts
+2026-04-05 00:00:00,Reminder Scheduler,Command,Create cron command for subscription reminders,125,Completed,09:00-11:00,Supports multiple thresholds
+2026-04-05 00:00:00,Reminder Business Logic,Backend,Implement 7/3/1 day reminder logic,95,Completed,11:00-12:30,Date edge cases handled
+2026-04-05 00:00:00,Outlook Integration,Backend,Integrate Microsoft Graph API for email reminders,125,Completed,13:30-15:30,Backend verified
+2026-04-05 00:00:00,Reminder Testing,Debugging,Test reminders via log driver and manual command,65,Completed,15:30-16:30,Verified delivery
+2026-05-05 00:00:00,Currency Conversion API,Backend,Integrate currency rates API and caching (12h),125,Completed,09:00-11:00,Performance optimized
+2026-05-05 00:00:00,Preferred Currency Display,Frontend,Display all costs in user-selected currency,95,Completed,11:00-12:30,UX consistency
+2026-06-05 00:00:00,Notion Side Peek Architecture,Planning,Design side-peek behavior and inline editing strategy,95,Completed,09:00-10:30,Key UX decision
+2026-06-05 00:00:00,Custom Properties Migration,Backend,Add custom_properties JSON column to subscriptions,65,Completed,10:30-11:30,Enables dynamic fields
+2026-06-05 00:00:00,Side Peek UI Implementation,Frontend,Implement slide-over detail panel (Alpine.js),190,Completed,12:30-15:30,Notion-like UX
+2026-06-05 00:00:00,Inline Editing Logic,Frontend,Add click-to-edit fields with AJAX saving,125,Completed,15:30-17:30,Real-time updates
+2026-07-05 00:00:00,Dynamic Properties Feature,Frontend,Add/remove custom properties in Side Peek,125,Completed,09:00-11:00,Persistent JSON storage
+2026-07-05 00:00:00,Properties Reordering,Frontend,Integrate SortableJS for drag & drop ordering,95,Completed,11:00-12:30,Smooth interaction
+2026-07-05 00:00:00,Side Peek Bug Fixes,Debugging,Fix hanging panel and referential equality issues,95,Completed,13:30-15:00,Stability fixes
+2026-08-05 00:00:00,UI Refinement – Notion Style,Frontend,"Compact cards, spacing, typography adjustments",125,Completed,09:00-11:00,Cleaner layout
+2026-08-05 00:00:00,Fixed Sidebar Layout,Frontend,Remove toggle and make sidebar static,65,Completed,11:00-12:00,Notion feel
+2026-09-05 00:00:00,Authentication Setup,Backend,Install Breeze and protect routes with auth,125,Completed,09:00-11:00,Security baseline
+2026-09-05 00:00:00,Admin User Management,Backend,Restrict registration and add admin user creation,125,Completed,11:00-13:00,Controlled access
+2026-09-05 00:00:00,Admin Logs Viewer,Backend,Create dashboard to view laravel logs,95,Completed,14:00-15:30,System monitoring
+2026-10-05 00:00:00,Activity Audit Log System,Backend,Implement activity_logs table and logging service,125,Completed,09:00-11:00,Who did what
+2026-10-05 00:00:00,Admin Activity Logs UI,Frontend,Display structured activity logs in admin panel,95,Completed,11:00-12:30,Audit-ready
+2026-11-05 00:00:00,Premium Login Page,UI,"Redesign login page (split layout, branding)",125,Completed,09:00-11:00,High-end look
+2026-11-05 00:00:00,Mobile Responsiveness,Frontend,Optimize layout for mobile breakpoints,95,Completed,11:00-12:30,Responsive verified
+2026-12-05 00:00:00,Global Search Feature,Frontend,Add real-time subscription search,65,Completed,09:00-10:00,Instant filtering
+2026-12-05 00:00:00,Loading Skeletons,UI,Add skeleton loaders for side peek,65,Completed,10:00-11:00,UX polish
+13/5/2026,Custom 404 Page,UI,Create premium dark themed 404 page,65,Completed,09:00-10:00,Easter egg included
+13/5/2026,Final QA & Regression Testing,QA,Test full system end-to-end,130,Completed,10:00-12:00,Production ready
+14/5/2026,Project Documentation,Documentation,Write README.md and USER_GUIDE.md,125,Completed,09:00-11:00,Delivery ready
+2026-01-25 00:00:00,Employee Survey Excel Report,Data Analysis & Automation,"Analyzed survey data, created implementation plan, and developed a Python script to generate a premium multi-sheet Excel report with styling and conditional formatting.",95,Completed,09:00-11:00,"Python, Pandas, Automation"
+2026-01-25 00:00:00,Contracting - KSA,Meeting with Manager,Meeting with manager to discuss department updates and plans,30,Completed,09:00-09:40,Meeting
+2026-01-25 00:00:00,Contracting - KSA,Team Meeting,Meeting with team to align on ongoing projects,25,Completed,10:00-10:40,Meeting
+2026-01-25 00:00:00,Contracting Middle East,Meeting with Manager,Meeting with manager to discuss regional updates,40,Completed,11:00-11:40,Meeting
+2026-01-25 00:00:00,Contracting Middle East,Team Meeting,Meeting with team to align on ongoing projects,20,Completed,12:00-12:40,Meeting
+2026-01-25 00:00:00,Accounts,Meeting with Mr. Abdelhamid,Meeting with Mr. Abdelhamid to review accounts,50,Completed,13:00-13:40,Meeting
+2026-01-25 00:00:00,All Departments,Follow-up Check-ins,Short 5-minute follow-ups with all employees,5,Completed,14:00-16:00,Follow-up
+2026-01-25 00:00:00,Refine Report: Group by Logic Type,Reports,Modify report to group data first by Contracting then Operations,45,Completed,09:00-09:45,
+2026-01-25 00:00:00,"Refine Report: Remove redundant ""Scoring Logic"" column",Reports,"Remove unnecessary ""Scoring Logic"" column from report",15,Completed,09:45-10:00,
+2026-01-25 00:00:00,Expand Report: Support Weekly/Monthly CSV exports,Reports,Add weekly and monthly CSV export functionality,95,Completed,10:00-11:30,
+2026-01-25 00:00:00,UI: Add download button for Weekly/Monthly on Leaderboard,UI,Add download buttons for Weekly and Monthly CSV on Leaderboard,45,Completed,11:30-12:15,
+2026-01-25 00:00:00,UI: Display current Scoring Matrix in Admin Dashboard,UI,Display current scoring matrix in Admin Dashboard,65,Completed,12:15-13:15,
+2026-01-25 00:00:00,Add Import UI to Admin Dashboard,UI,Add import CSV interface to Admin Dashboard,65,Completed,13:15-14:15,
+2026-01-25 00:00:00,Implement ScoringMatrix model and migration,Backend,Create ScoringMatrix model and migration,95,Completed,14:15-15:45,
+2026-01-25 00:00:00,Update ContractingScoring to use database values,Backend,Update ContractingScoring logic to use database instead of hardcoded values,95,Completed,15:45-17:15,
+2026-01-25 00:00:00,Implement importScoringMatrix in ZohoAdminController,Backend,Implement CSV import logic in ZohoAdminController,95,Completed,17:15-18:45,
+2026-01-25 00:00:00,Verify Import and Scoring Logic,Backend,Test CSV import and scoring logic for correctness,45,Completed,18:45-19:30,
+2026-01-25 00:00:00,Import: Support Clerk2 and Specialist2 columns,Backend,Add support for Clerk2 and Specialist2 columns in import,30,Completed,19:30-20:00,
+2026-01-25 00:00:00,Logic: Distinguish Clerk2 and Specialist2 roles in Scoring,Backend,Handle different scoring logic for Clerk2 and Specialist2 roles,65,Completed,20:00-21:00,
+2026-01-25 00:00:00,Logic: Handle backward compatibility for hardcoded matrix,Backend,Ensure backward compatibility with old hardcoded scoring matrix,65,Completed,21:00-22:00,
+2026-01-25 00:00:00,Create ZohoDailyReport Mailable class,Backend,Create Mailable class for Zoho daily report emails,45,Completed,22:00-22:45,
+2026-01-25 00:00:00,Refactor ZohoExportReports to email CSVs instead of storing locally,Backend,Refactor export logic to send CSVs by email instead of saving locally,65,Completed,22:45-23:45,
+2026-01-25 00:00:00,Implement cleanup logic to delete temporary CSV files after sending,Backend,Delete temporary CSV files after email sending,30,Completed,23:45-00:15,
+2026-01-25 00:00:00,Optimize Log Management (Auto-Archive & Email when > 10MB),Backend,Implement auto-archive and email logs if size exceeds 10MB,95,Completed,00:15-01:45,
+2026-01-13 00:00:00,System Health & Optimization,System Optimization,"Integration health checks, performance tuning, mobile responsiveness and stability verification",535,Completed,1–2 days,System stability
+2026-01-15 00:00:00,User Experience & Documentation,UX & Documentation,"UI refinements, documentation, onboarding materials and best practices",490,Completed,1–2 days,Handover ready
+,AI Cycle: Input & Orchestration,Development,Implement run_full_cycle.py to handle file inputs for AI processing.,210,Completed,,Cycle A
+,AI Cycle: Gemini Extraction Integration,Development,Implement extractor.py to send documents to Gemini API and parse JSON response.,250,Completed,,Cycle A
+,AI Cycle: Master DB Mapping Logic,Development,Implement mapper.py to fuzzy match extracted names with hotels_master.csv.,250,Completed,,Cycle A
+,AI Cycle: Delta Engine Implementation,Development,Implement delta_engine.py to compare yesterday vs today and find status changes.,230,Completed,,Cycle A
+,Rule-Based: Config & Identification,Development,Implement main.py to identify hotels and load specific JSON configs.,210,Completed,,Cycle B
+,Rule-Based: PDF Extraction Logic,Development,Implement src/extractor.py using pdfplumber with coordinate/color rules.,280,Completed,,Cycle B
+,Rule-Based: Snapshot Comparison,Development,Implement src/comparer.py to load previous snapshots and detect changes.,210,Completed,,Cycle B
+,Reporting & Email Automation,Development,Implement unified reporting and mailer modules for both cycles.,190,Completed,,Shared
+,Documentation & Lifecycle Review,Documentation,Write PROJECT_CYCLE.md explaining the two approaches.,125,Completed,,Shared

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام أتمتة متابعة الغرف بالفنادق</title>
+    <link rel="stylesheet" href="hotel_automation_style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🔄 نظام أتمتة متابعة الغرف بالفنادق</h1>
+            <p class="subtitle">Daily Hotel Room Availability Automation</p>
+        </header>
+
+        <!-- Flow Steps -->
+        <div class="flow-container">
+            <!-- Step 1 -->
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h2>📧 استقبال بيانات الفنادق</h2>
+                    <p>الفنادق ترسل <strong>ملفات Excel يومية</strong> عبر البريد الإلكتروني</p>
+                    <ul>
+                        <li>الغرف المتاحة</li>
+                        <li>الغرف المغلقة</li>
+                        <li>كل فندق يستخدم تنسيق مختلف (ألوان – أرقام – كلمات)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <!-- Step 2 -->
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h2>📥 سحب الإيميلات تلقائيًا</h2>
+                    <p>يقوم النظام بـ:</p>
+                    <ul>
+                        <li>متابعة البريد الإلكتروني المخصص للفنادق</li>
+                        <li>تحديد الإيميلات الخاصة بالفنادق فقط</li>
+                        <li>تحميل ملفات الـ Excel المرفقة تلقائيًا</li>
+                    </ul>
+                    <div class="highlight">➡️ بدون أي تدخل يدوي</div>
+                </div>
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <!-- Step 3 -->
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h2>💾 حفظ الملفات بشكل آمن</h2>
+                    <p>يتم حفظ جميع الملفات:</p>
+                    <ul>
+                        <li>حسب تاريخ الاستلام</li>
+                        <li>بنفس الصيغة الأصلية</li>
+                    </ul>
+                    <p class="benefit">وذلك لضمان سهولة الرجوع لأي ملف والمراجعة عند الحاجة</p>
+                </div>
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <!-- Step 4 -->
+            <div class="step highlight-step">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h2>🤖 توحيد وتفسير البيانات (معالجة ذكية)</h2>
+                    <p>يقوم النظام بتحليل كل ملف Excel:</p>
+                    <ul>
+                        <li>فهم تنسيق كل فندق على حدة</li>
+                        <li>تفسير معنى الألوان أو الأرقام أو النصوص</li>
+                        <li>تحويل كل البيانات إلى شكل موحّد</li>
+                    </ul>
+                    <div class="data-box">
+                        <strong>البيانات الموحدة تشمل:</strong>
+                        <ul>
+                            <li>اسم الفندق</li>
+                            <li>اسم الغرفة</li>
+                            <li>التاريخ</li>
+                            <li>حالة الغرفة (مفتوحة / مغلقة)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <!-- Step 5 -->
+            <div class="step">
+                <div class="step-number">5</div>
+                <div class="step-content">
+                    <h2>🔗 ربط الغرف بالكود الداخلي</h2>
+                    <p>يتم ربط بيانات الغرف مع ملف الغرف الرئيسي الخاص بالشركة</p>
+                    <ul>
+                        <li>كل غرفة يتم ربطها بالكود الرسمي المستخدم في السيستم</li>
+                        <li>أي غرفة غير معروفة يتم الإبلاغ عنها للمراجعة</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <!-- Step 6 -->
+            <div class="step">
+                <div class="step-number">6</div>
+                <div class="step-content">
+                    <h2>📊 حفظ لقطة يومية لحالة الغرف</h2>
+                    <p>يتم حفظ حالة الغرف يوميًا في قاعدة بيانات تحتوي على:</p>
+                    <ul>
+                        <li>الفندق</li>
+                        <li>كود الغرفة</li>
+                        <li>حالة الغرفة</li>
+                        <li>التاريخ</li>
+                    </ul>
+                    <p class="benefit">وذلك لإنشاء سجل تاريخي كامل</p>
+                </div>
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <!-- Step 7 -->
+            <div class="step highlight-step">
+                <div class="step-number">7</div>
+                <div class="step-content">
+                    <h2>🔄 مقارنة التغييرات اليومية</h2>
+                    <p>يقوم النظام بمقارنة:</p>
+                    <div class="comparison-box">
+                        <div class="compare-item">
+                            <strong>حالة الغرف بالأمس</strong>
+                        </div>
+                        <div class="vs">VS</div>
+                        <div class="compare-item">
+                            <strong>حالة الغرف اليوم</strong>
+                        </div>
+                    </div>
+                    <p>ويتم استخراج:</p>
+                    <ul>
+                        <li class="closed">الغرف التي كانت <strong>مفتوحة وأصبحت مغلقة</strong></li>
+                        <li class="opened">الغرف التي كانت <strong>مغلقة وأصبحت مفتوحة</strong></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <!-- Step 8 -->
+            <div class="step">
+                <div class="step-number">8</div>
+                <div class="step-content">
+                    <h2>📝 إنشاء التقارير</h2>
+                    <p>يتم إنشاء تقريرين يوميًا:</p>
+                    <div class="reports-grid">
+                        <div class="report-card closed-report">
+                            <h3>تقرير 1</h3>
+                            <p>الغرف التي أُغلقت اليوم</p>
+                        </div>
+                        <div class="report-card opened-report">
+                            <h3>تقرير 2</h3>
+                            <p>الغرف التي فُتحت اليوم</p>
+                        </div>
+                    </div>
+                    <p class="benefit">التقارير تكون منظمة وواضحة ومجمعة حسب الفندق</p>
+                </div>
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <!-- Step 9 -->
+            <div class="step">
+                <div class="step-number">9</div>
+                <div class="step-content">
+                    <h2>📤 إرسال التقارير تلقائيًا</h2>
+                    <p>يتم إرسال التقارير:</p>
+                    <ul>
+                        <li>تلقائيًا عبر البريد الإلكتروني</li>
+                        <li>إلى فريق التشغيل أو الإدارة</li>
+                        <li>بشكل يومي وبدون أي مجهود يدوي</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

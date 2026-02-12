@@ -1,0 +1,4121 @@
+--- EXTRACTED DATA OBJECT (Python List of Lists) ---
+Source PDF: D:\Z-programs\jupyter\pdf_to_html_test\uploads\Shangri-La Golden Sands - GSH Feb 26 - May 26 Close out as of 04 Feb 202....pdf
+Total Pages: 4
+
+pages_data = 
+[
+  [
+    [
+      [
+        {'bg_color': '#000000', 'text': 'Applicable Rate'
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': 'Code'
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': 'Code'
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': 'Superior Room'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#52efe8', 'text': 'X'
+        },
+        {'bg_color': '#52efe8', 'text': 'X'
+        },
+        {'bg_color': '#52efe8', 'text': 'X X'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#808080', 'text': ''
+        },
+        {'bg_color': '#808080', 'text': ''
+        },
+        {'bg_color': '#808080', 'text': ''
+        },
+        {'bg_color': '#ff0000', 'text': ''
+        },
+        {'bg_color': '#ff0000', 'text': ''
+        },
+        {'bg_color': '#ff0000', 'text': ''
+        },
+        {'bg_color': '#ff0000', 'text': ''
+        },
+        {'bg_color': '#ffff00', 'text': ''
+        },
+        {'bg_color': '#ffff00', 'text': ''
+        },
+        {'bg_color': '#ffff00', 'text': ''
+        },
+        {'bg_color': '#ffff00', 'text': ''
+        },
+        {'bg_color': '#ffff00', 'text': ''
+        },
+        {'bg_color': '#ff0000', 'text': ''
+        },
+        {'bg_color': '#ff0000', 'text': ''
+        },
+        {'bg_color': '#ffff00', 'text': ''
+        },
+        {'bg_color': '#ffff00', 'text': ''
+        },
+        {'bg_color': '#ffff00', 'text': ''
+        },
+        {'bg_color': '#ffff00', 'text': ''
+        },
+        {'bg_color': '#ffff00', 'text': ''
+        },
+        {'bg_color': '#ff0000', 'text': ''
+        },
+        {'bg_color': '#ff0000', 'text': ''
+        },
+        {'bg_color': '#ff0000', 'text': ''
+        },
+        {'bg_color': '#ffff00', 'text': ''
+        },
+        {'bg_color': '#ffff00', 'text': ''
+        },
+        {'bg_color': '#52efe8', 'text': ''
+        },
+        {'bg_color': '#52efe8', 'text': ''
+        },
+        {'bg_color': '#52efe8', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Deluxe Room'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#52efe8', 'text': 'X'
+        },
+        {'bg_color': '#52efe8', 'text': 'X'
+        },
+        {'bg_color': '#52efe8', 'text': 'X X'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'ALL Deluxe Room'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#52efe8', 'text': 'X'
+        },
+        {'bg_color': '#52efe8', 'text': 'X'
+        },
+        {'bg_color': '#52efe8', 'text': 'X X'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'ALL Executive Room'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#52efe8', 'text': 'X'
+        },
+        {'bg_color': '#52efe8', 'text': 'X'
+        },
+        {'bg_color': '#52efe8', 'text': 'X X'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Executive Room'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#ffff00', 'text': 'X'
+        },
+        {'bg_color': '#52efe8', 'text': 'X'
+        },
+        {'bg_color': '#52efe8', 'text': 'X'
+        },
+        {'bg_color': '#52efe8', 'text': 'X X'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Executive Suite'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#808080', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X X'
+        }
+      ]
+    ],
+    [
+      [
+        {'bg_color': '#8cb3e2', 'text': '2'
+        },
+        {'bg_color': '#ffffff', 'text': '= Minimum Length of Stay (MLOS) 2 Nights'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#8cb3e2', 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#91cf50', 'text': '3'
+        },
+        {'bg_color': '#ffffff', 'text': '= Minimum Length of Stay (MLOS) 3 Nights'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#91cf50', 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': 'X          = Closed'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': 'Closed for all rates (WSL-NB, WSL15-NB, WSL20-NB & WSL25-NB)'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': 'X          = Latest close out date'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': 'All rate code closed refer to the latest update date (as of email date)'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'X          = Close all promotions/ offers'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': 'Closed for all rate WSL15-NB, WSL20-NB, WSL25-NB except WSL-NB)'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#b1a0c6', 'text': 'X'
+        },
+        {'bg_color': None, 'text': "'     = Close for WSL20-NB & WSL25-NB  only"
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#b1a0c6', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': None, 'text': "'     = Close for WSL25-NB only"
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': '= latest update'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Updated as of:'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': '4-Feb-26'
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ]
+    ]
+  ],
+  [
+    [
+      [
+        {'bg_color': '#000000', 'text': 'Applicable Rate'
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': 'Code'
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': 'Code'
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': 'Superior Room'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Deluxe Room'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'ALL Deluxe Room'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'ALL'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'ALL Executive Room'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Executive Room'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Executive Suite'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        }
+      ]
+    ],
+    [
+      [
+        {'bg_color': '#8cb3e2', 'text': '2'
+        },
+        {'bg_color': '#ffffff', 'text': '= Minimum Length of Stay (MLOS) 2 Nights'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#8cb3e2', 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#91cf50', 'text': '3'
+        },
+        {'bg_color': '#ffffff', 'text': '= Minimum Length of Stay (MLOS) 3 Nights'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#91cf50', 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': 'X          = Closed'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': 'Closed for all rates (WSL-NB, WSL15-NB, WSL20-NB & WSL25-NB)'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': 'X          = Latest close out date'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': 'All rate code closed refer to the latest update date (as of email date)'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'X          = Close all promotions/ offers'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': 'Closed for all rate WSL15-NB, WSL20-NB, WSL25-NB except WSL-NB)'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#b1a0c6', 'text': 'X'
+        },
+        {'bg_color': None, 'text': "'     = Close for WSL20-NB & WSL25-NB  only"
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#b1a0c6', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': None, 'text': "'     = Close for WSL25-NB only"
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ]
+    ],
+    [
+      [
+        {'bg_color': None, 'text': 'Updated as of:'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': '4-Feb-26'
+        }
+      ]
+    ]
+  ],
+  [
+    [
+      [
+        {'bg_color': '#000000', 'text': 'Applicable Rate'
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': 'Code'
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': 'Code'
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': 'Superior Room'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Deluxe Room'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'ALL Deluxe Room'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'ALL'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'ALL Executive Room'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Executive Room'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Executive Suite'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        }
+      ]
+    ],
+    [
+      [
+        {'bg_color': '#8cb3e2', 'text': '2'
+        },
+        {'bg_color': '#ffffff', 'text': '= Minimum Length of Stay (MLOS) 2 Nights'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#8cb3e2', 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#91cf50', 'text': '3'
+        },
+        {'bg_color': '#ffffff', 'text': '= Minimum Length of Stay (MLOS) 3 Nights'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#91cf50', 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': 'X          = Closed'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': 'Closed for all rates (WSL-NB, WSL15-NB, WSL20-NB & WSL25-NB)'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': 'X          = Latest close out date'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': 'All rate code closed refer to the latest update date (as of email date)'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'X          = Close all promotions/ offers'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': 'Closed for all rate WSL15-NB, WSL20-NB, WSL25-NB except WSL-NB)'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#b1a0c6', 'text': 'X'
+        },
+        {'bg_color': None, 'text': "'     = Close for WSL20-NB & WSL25-NB  only"
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#b1a0c6', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': None, 'text': "'     = Close for WSL25-NB only"
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ]
+    ],
+    [
+      [
+        {'bg_color': None, 'text': 'Updated as of:'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': '4-Feb-26'
+        }
+      ]
+    ]
+  ],
+  [
+    [
+      [
+        {'bg_color': '#000000', 'text': 'Applicable Rate'
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': 'Code'
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': 'Code'
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#000000', 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#000000', 'text': ''
+        },
+        {'bg_color': '#ff0000', 'text': ''
+        },
+        {'bg_color': '#ff0000', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': 'Superior Room'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': '#ff0000', 'text': ''
+        },
+        {'bg_color': '#ff0000', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Deluxe Room'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'ALL Deluxe Room'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'ALL'
+        },
+        {'bg_color': '#ff0000', 'text': ''
+        },
+        {'bg_color': '#ff0000', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'ALL Executive Room'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Executive Room'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Executive Suite'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        },
+        {'bg_color': '#ff0000', 'text': 'X'
+        }
+      ]
+    ],
+    [
+      [
+        {'bg_color': '#8cb3e2', 'text': '2'
+        },
+        {'bg_color': '#ffffff', 'text': '= Minimum Length of Stay (MLOS) 2 Nights'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#8cb3e2', 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#91cf50', 'text': '3'
+        },
+        {'bg_color': '#ffffff', 'text': '= Minimum Length of Stay (MLOS) 3 Nights'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#91cf50', 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': 'X          = Closed'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': 'Closed for all rates (WSL-NB, WSL15-NB, WSL20-NB & WSL25-NB)'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': 'X          = Latest close out date'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': 'All rate code closed refer to the latest update date (as of email date)'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'X          = Close all promotions/ offers'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': 'Closed for all rate WSL15-NB, WSL20-NB, WSL25-NB except WSL-NB)'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#b1a0c6', 'text': 'X'
+        },
+        {'bg_color': None, 'text': "'     = Close for WSL20-NB & WSL25-NB  only"
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#b1a0c6', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#fbd4b3', 'text': 'X'
+        },
+        {'bg_color': None, 'text': "'     = Close for WSL25-NB only"
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ]
+    ],
+    [
+      [
+        {'bg_color': None, 'text': 'Updated as of:'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#ffffff', 'text': '4-Feb-26'
+        }
+      ]
+    ]
+  ]
+]

@@ -1,0 +1,4537 @@
+--- EXTRACTED DATA OBJECT (Python List of Lists) ---
+Source PDF: D:\Z-programs\jupyter\pdf_to_html_test\uploads\Pelangi Beach Resort - 29 JAN 2026 - Close Out  Free Sale Room Inventory....pdf
+Total Pages: 1
+
+pages_data = 
+[
+  [
+    [
+      [
+        {'bg_color': '#ffbf00', 'text': 'YEAR 2026'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': '#ffbf00', 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n'
+        },
+        {'bg_color': None, 'text': 'n n n'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Room Types'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': '1-Jan2'
+        },
+        {'bg_color': None, 'text': 'n2-Jan3'
+        },
+        {'bg_color': None, 'text': 'n3-Jan4'
+        },
+        {'bg_color': None, 'text': 'n4-Jan5'
+        },
+        {'bg_color': None, 'text': 'n5-Jan6'
+        },
+        {'bg_color': None, 'text': 'n6-Jan7'
+        },
+        {'bg_color': None, 'text': 'n7-Jan8'
+        },
+        {'bg_color': None, 'text': 'n8-Jan9'
+        },
+        {'bg_color': None, 'text': 'n9-Jan10'
+        },
+        {'bg_color': None, 'text': 'an10-Jan11'
+        },
+        {'bg_color': None, 'text': 'an11-Jan12'
+        },
+        {'bg_color': None, 'text': 'an12-Jan13'
+        },
+        {'bg_color': None, 'text': 'an13-Jan14'
+        },
+        {'bg_color': None, 'text': 'an14-Jan15'
+        },
+        {'bg_color': None, 'text': 'an15-Jan16'
+        },
+        {'bg_color': None, 'text': 'an16-Jan17'
+        },
+        {'bg_color': None, 'text': 'an17-Jan18'
+        },
+        {'bg_color': None, 'text': 'an18-Jan19'
+        },
+        {'bg_color': None, 'text': 'an19-Jan20'
+        },
+        {'bg_color': None, 'text': 'an20-Jan21'
+        },
+        {'bg_color': None, 'text': 'an21-Jan22'
+        },
+        {'bg_color': None, 'text': 'an22-Jan23'
+        },
+        {'bg_color': None, 'text': 'an23-Jan24'
+        },
+        {'bg_color': None, 'text': 'an24-Jan25'
+        },
+        {'bg_color': None, 'text': 'an25-Jan26'
+        },
+        {'bg_color': None, 'text': 'an26-Jan27'
+        },
+        {'bg_color': None, 'text': 'an27-Jan28'
+        },
+        {'bg_color': None, 'text': 'an28-Jan29'
+        },
+        {'bg_color': None, 'text': 'an29-Jan30'
+        },
+        {'bg_color': None, 'text': 'an30-Jan31 an31-Jan'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None,
+     'text': '1-Ja2-Ja3-Ja4-Ja5-Ja6-Ja7-Ja8-Ja9-Ja10-J11-J12-J13-J14-J15-J16-J17-J18-J19-J20-J21-J22-J23-J24-J25-J26-J27-J28-J29-J30-J31-J'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Garden Terrace'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Lake Front'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pool Terrace'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Island View'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Seaview'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Family Room'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Island View Family Room'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pelangi Junior Suite'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'R'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B B'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pelangi Suite'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': '#000000', 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B B'
+        }
+      ]
+    ],
+    [
+      [
+        {'bg_color': None, 'text': 'Room Types'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': '1-Feb2-'
+        },
+        {'bg_color': None, 'text': 'eb2-Feb3-'
+        },
+        {'bg_color': None, 'text': 'eb3-Feb4-'
+        },
+        {'bg_color': None, 'text': 'eb4-Feb5-'
+        },
+        {'bg_color': None, 'text': 'eb5-Feb6-'
+        },
+        {'bg_color': None, 'text': 'eb6-Feb7-'
+        },
+        {'bg_color': None, 'text': 'eb7-Feb8-'
+        },
+        {'bg_color': None, 'text': 'eb8-Feb9-'
+        },
+        {'bg_color': None, 'text': 'eb9-Feb10'
+        },
+        {'bg_color': None, 'text': 'eb10-Feb11-'
+        },
+        {'bg_color': None, 'text': 'Feb11-Feb12-'
+        },
+        {'bg_color': None, 'text': 'Feb12-Feb13-'
+        },
+        {'bg_color': None, 'text': 'Feb13-Feb14-'
+        },
+        {'bg_color': None, 'text': 'Feb14-Feb15-'
+        },
+        {'bg_color': None, 'text': 'Feb15-Feb16-'
+        },
+        {'bg_color': None, 'text': 'Feb16-Feb17-'
+        },
+        {'bg_color': None, 'text': 'Feb17-Feb18-'
+        },
+        {'bg_color': None, 'text': 'Feb18-Feb19-'
+        },
+        {'bg_color': None, 'text': 'Feb19-Feb20-'
+        },
+        {'bg_color': None, 'text': 'Feb20-Feb21-'
+        },
+        {'bg_color': None, 'text': 'Feb21-Feb22-'
+        },
+        {'bg_color': None, 'text': 'Feb22-Feb23-'
+        },
+        {'bg_color': None, 'text': 'Feb23-Feb24-'
+        },
+        {'bg_color': None, 'text': 'Feb24-Feb25-'
+        },
+        {'bg_color': None, 'text': 'Feb25-Feb26-'
+        },
+        {'bg_color': None, 'text': 'Feb26-Feb27-'
+        },
+        {'bg_color': None, 'text': 'Feb27-Feb28- Feb28-Feb'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None,
+     'text': '1-F2-F3-F4-F5-F6-F7-F8-F9-F10-F11-F12-F13-F14-F15-F16-F17-F18-F19-F20-F21-F22-F23-F24-F25-F26-F27-F28-F'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Garden Terrace'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Lake Front'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pool Terrace'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Island View'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Seaview'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Family Room'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Island View Family Room'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pelangi Junior Suite'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pelangi Suite'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B B'
+        }
+      ]
+    ],
+    [
+      [
+        {'bg_color': None, 'text': 'Room Types'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'MarMar'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar'
+        },
+        {'bg_color': None, 'text': 'Mar Mar'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Room Types'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': '1-Mar2-'
+        },
+        {'bg_color': None, 'text': 'ar2-Mar3-'
+        },
+        {'bg_color': None, 'text': 'ar3-Mar4-'
+        },
+        {'bg_color': None, 'text': 'ar4-Mar5-'
+        },
+        {'bg_color': None, 'text': 'ar5-Mar6-'
+        },
+        {'bg_color': None, 'text': 'ar6-Mar7-'
+        },
+        {'bg_color': None, 'text': 'ar7-Mar8-'
+        },
+        {'bg_color': None, 'text': 'ar8-Mar9-'
+        },
+        {'bg_color': None, 'text': 'ar9-Mar10-'
+        },
+        {'bg_color': None, 'text': 'Mar10-Ma11'
+        },
+        {'bg_color': None, 'text': 'Ma11-Ma12'
+        },
+        {'bg_color': None, 'text': 'Ma12-Ma13'
+        },
+        {'bg_color': None, 'text': 'Ma13-Ma14'
+        },
+        {'bg_color': None, 'text': 'Ma14-Ma15'
+        },
+        {'bg_color': None, 'text': 'Ma15-Ma16'
+        },
+        {'bg_color': None, 'text': 'Ma16-Ma17'
+        },
+        {'bg_color': None, 'text': 'Ma17-Ma18'
+        },
+        {'bg_color': None, 'text': 'Ma18-Ma19'
+        },
+        {'bg_color': None, 'text': 'Ma19-Ma20'
+        },
+        {'bg_color': None, 'text': 'Ma20-Ma21'
+        },
+        {'bg_color': None, 'text': 'Ma21-Ma22'
+        },
+        {'bg_color': None, 'text': 'Ma22-Ma23'
+        },
+        {'bg_color': None, 'text': 'Ma23-Ma24'
+        },
+        {'bg_color': None, 'text': 'Ma24-Ma25'
+        },
+        {'bg_color': None, 'text': 'Ma25-Ma26'
+        },
+        {'bg_color': None, 'text': 'Ma26-Ma27'
+        },
+        {'bg_color': None, 'text': 'Ma27-Ma28'
+        },
+        {'bg_color': None, 'text': 'Ma28-Ma29'
+        },
+        {'bg_color': None, 'text': 'Ma29-Ma30'
+        },
+        {'bg_color': None, 'text': 'Ma30-Ma31 Ma31-Ma'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None,
+     'text': '1-M2-M3-M4-M5-M6-M7-M8-M9-M10-M11-M12-M13-M14-M15-M16-M17-M18-M19-M20-M21-M22-M23-M24-M25-M26-M27-M28-M29-M30-M31-M'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Garden Terrace'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Lake Front'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pool Terrace'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Island View'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Seaview'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O R'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Family Room'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Island View Family Room'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pelangi Junior Suite'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pelangi Suite'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ]
+    ],
+    [
+      [
+        {'bg_color': None, 'text': 'Room Types'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': '1-Apr2-'
+        },
+        {'bg_color': None, 'text': 'pr2-Apr3-'
+        },
+        {'bg_color': None, 'text': 'pr3-Apr4-'
+        },
+        {'bg_color': None, 'text': 'pr4-Apr5-'
+        },
+        {'bg_color': None, 'text': 'pr5-Apr6-'
+        },
+        {'bg_color': None, 'text': 'pr6-Apr7-'
+        },
+        {'bg_color': None, 'text': 'pr7-Apr8-'
+        },
+        {'bg_color': None, 'text': 'pr8-Apr9-'
+        },
+        {'bg_color': None, 'text': 'pr9-Apr10'
+        },
+        {'bg_color': None, 'text': 'pr10-Apr11-'
+        },
+        {'bg_color': None, 'text': 'Apr11-Apr12-'
+        },
+        {'bg_color': None, 'text': 'Apr12-Apr13-'
+        },
+        {'bg_color': None, 'text': 'Apr13-Apr14-'
+        },
+        {'bg_color': None, 'text': 'Apr14-Apr15-'
+        },
+        {'bg_color': None, 'text': 'Apr15-Apr16-'
+        },
+        {'bg_color': None, 'text': 'Apr16-Apr17-'
+        },
+        {'bg_color': None, 'text': 'Apr17-Apr18-'
+        },
+        {'bg_color': None, 'text': 'Apr18-Apr19-'
+        },
+        {'bg_color': None, 'text': 'Apr19-Apr20-'
+        },
+        {'bg_color': None, 'text': 'Apr20-Apr21-'
+        },
+        {'bg_color': None, 'text': 'Apr21-Apr22-'
+        },
+        {'bg_color': None, 'text': 'Apr22-Apr23-'
+        },
+        {'bg_color': None, 'text': 'Apr23-Apr24-'
+        },
+        {'bg_color': None, 'text': 'Apr24-Apr25-'
+        },
+        {'bg_color': None, 'text': 'Apr25-Apr26-'
+        },
+        {'bg_color': None, 'text': 'Apr26-Apr27-'
+        },
+        {'bg_color': None, 'text': 'Apr27-Apr28-'
+        },
+        {'bg_color': None, 'text': 'Apr28-Apr29-'
+        },
+        {'bg_color': None, 'text': 'Apr29-Apr30- Apr30-Apr'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None,
+     'text': '1-A2-A3-A4-A5-A6-A7-A8-A9-A10-A11-A12-A13-A14-A15-A16-A17-A18-A19-A20-A21-A22-A23-A24-A25-A26-A27-A28-A29-A30-A'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Garden Terrace'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'R O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Lake Front'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pool Terrace'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Island View'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Seaview'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Family Room'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Island View Family Room'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pelangi Junior Suite'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pelangi Suite'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'B'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ]
+    ],
+    [
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'ay'
+        },
+        {'bg_color': None, 'text': 'ay'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'ay'
+        },
+        {'bg_color': None, 'text': 'ay'
+        },
+        {'bg_color': None, 'text': 'ay'
+        },
+        {'bg_color': None, 'text': 'ay'
+        },
+        {'bg_color': None, 'text': 'ay'
+        },
+        {'bg_color': None, 'text': 'ay'
+        },
+        {'bg_color': None, 'text': 'ay MayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM'
+        },
+        {'bg_color': None, 'text': 'yMayM yMay'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Room Types'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': '1-Ma 1-May2-M'
+        },
+        {'bg_color': None, 'text': 'a2-Ma y2-May3-M'
+        },
+        {'bg_color': None, 'text': 'a3-Ma y3-May4-M'
+        },
+        {'bg_color': None, 'text': 'a4-Ma y4-May5-M'
+        },
+        {'bg_color': None, 'text': 'a5-Ma y5-May6-M'
+        },
+        {'bg_color': None, 'text': 'a6-Ma y6-May7-M'
+        },
+        {'bg_color': None, 'text': 'a7-Ma y7-May8-M'
+        },
+        {'bg_color': None, 'text': 'a8-Ma y8-May9-M'
+        },
+        {'bg_color': None, 'text': 'a9-Ma y9-May0-'
+        },
+        {'bg_color': None, 'text': 'a0-Ma 0-May1-M'
+        },
+        {'bg_color': None, 'text': 'a1-Ma y1-May2-M'
+        },
+        {'bg_color': None, 'text': 'a2-Ma y2-May3-M'
+        },
+        {'bg_color': None, 'text': 'a3-Ma y3-May4-M'
+        },
+        {'bg_color': None, 'text': 'a4-Ma y4-May5-M'
+        },
+        {'bg_color': None, 'text': 'a5-Ma y5-May6-M'
+        },
+        {'bg_color': None, 'text': 'a6-Ma y6-May7-M'
+        },
+        {'bg_color': None, 'text': 'a7-Ma y7-May8-M'
+        },
+        {'bg_color': None, 'text': 'a8-Ma y8-May9-M'
+        },
+        {'bg_color': None, 'text': 'a9-Ma y9-May0-M'
+        },
+        {'bg_color': None, 'text': 'a0-Ma y0-May1-M'
+        },
+        {'bg_color': None, 'text': 'a1-Ma y1-May2-M'
+        },
+        {'bg_color': None, 'text': 'a2-Ma y2-May3-M'
+        },
+        {'bg_color': None, 'text': 'a3-Ma y3-May4-M'
+        },
+        {'bg_color': None, 'text': 'a4-Ma y4-May5-M'
+        },
+        {'bg_color': None, 'text': 'a5-Ma y5-May6-M'
+        },
+        {'bg_color': None, 'text': 'a6-Ma y6-May7-M'
+        },
+        {'bg_color': None, 'text': 'a7-Ma y7-May8-M'
+        },
+        {'bg_color': None, 'text': 'a8-Ma y8-May9-M'
+        },
+        {'bg_color': None, 'text': 'a9-Ma y9-May0-M'
+        },
+        {'bg_color': None, 'text': 'a0-Ma y0-May1-M a1-Ma y1-May'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Room Types'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None,
+     'text': '1-M2-M3-M4-M5-M6-M7-M8-M9-M10-M11-M12-M13-M14-M15-M16-M17-M18-M19-M20-M21-M22-M23-M24-M25-M26-M27-M28-M29-M30-M31-M'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Garden Terrace'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Lake Front'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pool Terrace'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Island View'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Seaview'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Family Room'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Island View Family Room'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pelangi Junior Suite'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pelangi Suite'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ]
+    ],
+    [
+      [
+        {'bg_color': None, 'text': 'Room Types'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': '1-Jun2-'
+        },
+        {'bg_color': None, 'text': 'n2-Jun3-'
+        },
+        {'bg_color': None, 'text': 'n3-Jun4-'
+        },
+        {'bg_color': None, 'text': 'n4-Jun5-'
+        },
+        {'bg_color': None, 'text': 'n5-Jun6-'
+        },
+        {'bg_color': None, 'text': 'n6-Jun7-'
+        },
+        {'bg_color': None, 'text': 'n7-Jun8-'
+        },
+        {'bg_color': None, 'text': 'n8-Jun9-'
+        },
+        {'bg_color': None, 'text': 'n9-Jun10'
+        },
+        {'bg_color': None, 'text': 'un10-Jun11-'
+        },
+        {'bg_color': None, 'text': 'un11-Jun12-'
+        },
+        {'bg_color': None, 'text': 'un12-Jun13-'
+        },
+        {'bg_color': None, 'text': 'un13-Jun14-'
+        },
+        {'bg_color': None, 'text': 'un14-Jun15-'
+        },
+        {'bg_color': None, 'text': 'un15-Jun16-'
+        },
+        {'bg_color': None, 'text': 'un16-Jun17-'
+        },
+        {'bg_color': None, 'text': 'un17-Jun18-'
+        },
+        {'bg_color': None, 'text': 'un18-Jun19-'
+        },
+        {'bg_color': None, 'text': 'un19-Jun20-'
+        },
+        {'bg_color': None, 'text': 'un20-Jun21-'
+        },
+        {'bg_color': None, 'text': 'un21-Jun22-'
+        },
+        {'bg_color': None, 'text': 'un22-Jun23-'
+        },
+        {'bg_color': None, 'text': 'un23-Jun24-'
+        },
+        {'bg_color': None, 'text': 'un24-Jun25-'
+        },
+        {'bg_color': None, 'text': 'un25-Jun26-'
+        },
+        {'bg_color': None, 'text': 'un26-Jun27-'
+        },
+        {'bg_color': None, 'text': 'un27-Jun28-'
+        },
+        {'bg_color': None, 'text': 'un28-Jun29-'
+        },
+        {'bg_color': None, 'text': 'un29-Jun30- un30-Jun'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None,
+     'text': '1-Ju2-Ju3-Ju4-Ju5-Ju6-Ju7-Ju8-Ju9-Ju10-J11-J12-J13-J14-J15-J16-J17-J18-J19-J20-J21-J22-J23-J24-J25-J26-J27-J28-J29-J30-J'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': ''
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Garden Terrace'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Lake Front'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pool Terrace'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Island View'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Seaview'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Family Room'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Island View Family Room'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O'
+        },
+        {'bg_color': None, 'text': 'O O'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pelangi Junior Suite'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ],
+      [
+        {'bg_color': None, 'text': 'Pelangi Suite'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': ''
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R'
+        },
+        {'bg_color': None, 'text': 'R R'
+        }
+      ]
+    ]
+  ]
+]

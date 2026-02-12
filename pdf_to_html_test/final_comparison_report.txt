@@ -1,0 +1,201 @@
+--- COMPARISON REPORT ---
+Generated: 2026-02-12 12:03:40.502080
+OLD: Traders Hotel Kuala Lumpur - 2026_WSL Close Out as of 290126.pdf
+NEW: Traders Hotel Kuala Lumpur - 2026_WSL Close Out as of 050226.pdf
+--------------------------------------------------
+
+[Processing OLD File]...
+  Master Template: 60 rooms.
+
+[Processing NEW File]...
+
+[AUDIT] Checking Data Completeness for: OLD FILE
+  2026-07: Found 4 days. Range: 2026-07-01 -> 2026-07-13 [WARNING: LOW COUNT]
+
+[AUDIT] Checking Data Completeness for: NEW FILE
+
+[Comparison Stats]
+  Old Data Points: 45
+  New Data Points: 0
+
+--- DIFFERENCES FOUND: 45 ---
+[2026-07-01] Aug Sat01-Aug Sun02-Aug Mon03-Aug Tue04-Aug Wed05-Aug Thu06-Aug Fri07-Aug Sat08-Aug Sun09-Aug Mon10-Aug Tue11-Aug Wed12-Aug Thu13-Aug Fri14-Aug Sat15-Aug Sun16-Aug Mon17-Aug Tue18-Aug Wed19-Aug Thu20-Aug Fri21-Aug Sat22-Aug Sun23-Aug Mon24-Aug Tue25-Aug Wed26-Aug Thu27-Aug Fri28-Aug Sat29-Aug Sun30-Aug Mon31-
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-01] City View Suite
+   OLD: City View Suite (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-01] December Tue01-Dec Wed02-Dec Thu03-Dec Fri04-Dec Sat05-Dec Sun06-Dec Mon07-Dec Tue08-Dec Wed09-Dec Thu10-Dec Fri11-Dec Sat12-Dec Sun13-Dec Mon14-Dec Tue15-Dec Wed16-Dec Thu17-Dec Fri18-Dec Sat19-Dec Sun20-Dec Mon21-Dec Tue22-Dec Wed23-Dec Thu24-Dec Fri25-Dec Sat26-Dec Sun27-Dec Mon28-Dec Tue29-Dec Wed30-Dec Thu31-
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-01] Deluxe Room (King Bed)
+   OLD: Deluxe Room (King Bed) (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-01] Deluxe Room (Twin Bed)
+   OLD: Deluxe Room (Twin Bed) (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-01] Deluxe Twin Towers View Room (King Bed)
+   OLD: Deluxe Twin Towers View Room (King Bed) (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-01] Deluxe Twin Towers View Room (Twin Bed)
+   OLD: Deluxe Twin Towers View Room (Twin Bed) (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-01] July Wed01-Jul Thu02-Jul Fri03-
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-01] November Sun01-Nov Mon02-Nov Tue03-Nov Wed04-Nov Thu05-Nov Fri06-Nov Sat07-Nov Sun08-Nov Mon09-Nov Tue10-Nov Wed11-Nov Thu12-Nov Fri13-Nov Sat14-Nov Sun15-Nov Mon16-Nov Tue17-Nov Wed18-Nov Thu19-Nov Fri20-Nov Sat21-Nov Sun22-Nov Mon23-Nov Tue24-Nov Wed25-Nov Thu26-Nov Fri27-Nov Sat28-Nov Sun29-Nov Mon30-
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-01] October Thu01-Oct Fri02-Oct Sat03-Oct Sun04-Oct Mon05-Oct Tue06-Oct Wed07-Oct Thu08-Oct Fri09-Oct Sat10-Oct Sun11-Oct Mon12-Oct Tue13-Oct Wed14-Oct Thu15-Oct Fri16-Oct Sat17-Oct Sun18-Oct Mon19-Oct Tue20-Oct Wed21-Oct Thu22-Oct Fri23-Oct Sat24-Oct Sun25-Oct Mon26-Oct Tue27-Oct Wed28-Oct Thu29-Oct Fri30-Oct Sat31-
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-01] September Tue01-Sep Wed02-Sep Thu03-Sep Fri04-Sep Sat05-Sep Sun06-Sep Mon07-Sep Tue08-Sep Wed09-Sep Thu10-Sep Fri11-Sep Sat12-Sep Sun13-Sep Mon14-Sep Tue15-Sep Wed16-Sep Thu17-Sep Fri18-Sep Sat19-Sep Sun20-Sep Mon21-Sep Tue22-Sep Wed23-Sep Thu24-Sep Fri25-Sep Sat26-Sep Sun27-Sep Mon28-Sep Tue29-Sep Wed30-
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-01] Traders Club Room
+   OLD: Traders Club Room (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-01] Traders Club Twin Towers View Room (King Bed)
+   OLD: Traders Club Twin Towers View Room (King Bed) (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-01] Traders Club Twin Towers View Room (Twin Bed)
+   OLD: Traders Club Twin Towers View Room (Twin Bed) (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-01] Twin Towers View Suite
+   OLD: Twin Towers View Suite (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-04] City View Suite
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-04] Deluxe Room (King Bed)
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-04] Deluxe Room (Twin Bed)
+   OLD: X (#ff0000)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-04] Deluxe Twin Towers View Room (King Bed)
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-04] Deluxe Twin Towers View Room (Twin Bed)
+   OLD: X (#ff0000)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-04] July Wed01-Jul Thu02-Jul Fri03-
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-04] Traders Club Room
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-04] Traders Club Twin Towers View Room (King Bed)
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-04] Traders Club Twin Towers View Room (Twin Bed)
+   OLD: X (#ff0000)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-04] Twin Towers View Suite
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-12] City View Suite
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-12] Deluxe Room (King Bed)
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-12] Deluxe Room (Twin Bed)
+   OLD: X (#ff0000)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-12] Deluxe Twin Towers View Room (King Bed)
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-12] Deluxe Twin Towers View Room (Twin Bed)
+   OLD: X (#ff0000)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-12] July Wed01-Jul Thu02-Jul Fri03-
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-12] Traders Club Room
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-12] Traders Club Twin Towers View Room (King Bed)
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-12] Traders Club Twin Towers View Room (Twin Bed)
+   OLD: X (#ff0000)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-12] Twin Towers View Suite
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-13] City View Suite
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-13] Deluxe Room (King Bed)
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-13] Deluxe Room (Twin Bed)
+   OLD: X (#ff0000)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-13] Deluxe Twin Towers View Room (King Bed)
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-13] Deluxe Twin Towers View Room (Twin Bed)
+   OLD: X (#ff0000)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-13] July Wed01-Jul Thu02-Jul Fri03-
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-13] Traders Club Room
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-13] Traders Club Twin Towers View Room (King Bed)
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-13] Traders Club Twin Towers View Room (Twin Bed)
+   OLD: X (#ff0000)
+   NEW:  (MISSING)
+------------------------------
+[2026-07-13] Twin Towers View Suite
+   OLD:  (None)
+   NEW:  (MISSING)
+------------------------------
