@@ -1,0 +1,14 @@
+<hotels>
+  <hotel>
+    <id>1</id>
+    <name>Sun Hotel</name>
+    <city>Cairo</city>
+    <price>120</price>
+  </hotel>
+  <hotel>
+    <id>2</id>
+    <name>Moon Resort</name>
+    <city>Dubai</city>
+    <price>200</price>
+  </hotel>
+</hotels>

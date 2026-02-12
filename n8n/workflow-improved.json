@@ -1,0 +1,237 @@
+{
+  "name": "WhatsApp Auto Reply with Gemini - Improved",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "whatsapp-webhook",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "webhook-node",
+      "name": "Webhook - استقبال الرسائل",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [250, 300],
+      "webhookId": "whatsapp-incoming"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json.type }}",
+              "operation": "equals",
+              "value2": "text"
+            }
+          ]
+        }
+      },
+      "id": "filter-text",
+      "name": "تصفية الرسائل النصية",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [450, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "// إعداد البيانات لإرسالها إلى Gemini\nconst originalMessage = $input.item.json;\n\n// استخراج معلومات الرسالة\nconst messageText = originalMessage.body || originalMessage.text || '';\nconst fromNumber = originalMessage.from || originalMessage.fromNumber || '';\nconst instanceId = originalMessage.instance || $env.ULTRAMSG_INSTANCE;\n\n// إنشاء prompt محسّن لـ Gemini\nconst prompt = `أنت مساعد ذكي ومهذب. رد على الرسالة التالية من WhatsApp بطريقة مفيدة وواضحة:\n\nالرسالة: ${messageText}\n\nيرجى الرد بشكل مختصر ومفيد.`;\n\nreturn {\n  json: {\n    prompt: prompt,\n    fromNumber: fromNumber,\n    instanceId: instanceId,\n    originalMessage: originalMessage\n  }\n};"
+      },
+      "id": "prepare-gemini",
+      "name": "إعداد البيانات لـ Gemini",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [650, 200]
+    },
+    {
+      "parameters": {
+        "url": "=https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent",
+        "authentication": "none",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyContentType": "json",
+        "jsonBody": "={\n  \"contents\": [{\n    \"parts\": [{\n      \"text\": \"{{ $json.prompt }}\"\n    }]\n  }],\n  \"generationConfig\": {\n    \"temperature\": 0.7,\n    \"topK\": 40,\n    \"topP\": 0.95,\n    \"maxOutputTokens\": 1024\n  }\n}",
+        "options": {
+          "queryParameters": {
+            "parameters": [
+              {
+                "name": "key",
+                "value": "={{ $env.GEMINI_API_KEY }}"
+              }
+            ]
+          }
+        }
+      },
+      "id": "gemini-api",
+      "name": "Gemini API - توليد الرد",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [850, 200]
+    },
+    {
+      "parameters": {
+        "jsCode": "// استخراج النص من رد Gemini\nconst geminiResponse = $input.item.json;\nlet replyText = 'شكرًا لك على رسالتك!';\n\ntry {\n  if (geminiResponse.candidates && geminiResponse.candidates.length > 0) {\n    const candidate = geminiResponse.candidates[0];\n    if (candidate.content && candidate.content.parts && candidate.content.parts.length > 0) {\n      replyText = candidate.content.parts[0].text || replyText;\n    }\n  }\n} catch (error) {\n  console.error('Error parsing Gemini response:', error);\n}\n\n// الحصول على معلومات الرسالة الأصلية\nconst preparedData = $('إعداد البيانات لـ Gemini').item.json;\n\n// تنظيف النص من أي رموز غير ضرورية\nreplyText = replyText.trim().replace(/\\*\\*/g, '').replace(/\\*/g, '');\n\n// تحديد طول الرسالة (WhatsApp limit: 4096 characters)\nif (replyText.length > 4000) {\n  replyText = replyText.substring(0, 4000) + '...';\n}\n\nreturn {\n  json: {\n    replyText: replyText,\n    from: preparedData.fromNumber,\n    instance: preparedData.instanceId,\n    token: $env.ULTRAMSG_TOKEN\n  }\n};"
+      },
+      "id": "process-response",
+      "name": "معالجة رد Gemini",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1050, 200]
+    },
+    {
+      "parameters": {
+        "url": "=https://api.ultramsg.com/{{ $json.instance }}/messages/chat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "token",
+              "value": "={{ $json.token }}"
+            },
+            {
+              "name": "to",
+              "value": "={{ $json.from }}"
+            },
+            {
+              "name": "body",
+              "value": "={{ $json.replyText }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "send-reply",
+      "name": "إرسال الرد عبر UltraMsg",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [1250, 200]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { \"status\": \"success\", \"message\": \"تم استلام الرسالة ومعالجتها بنجاح\", \"timestamp\": new Date().toISOString() } }}"
+      },
+      "id": "webhook-response",
+      "name": "Webhook Response",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [1450, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "number": [
+            {
+              "value1": "={{ $json.replyText.length }}",
+              "operation": "larger",
+              "value2": 0
+            }
+          ]
+        }
+      },
+      "id": "check-reply",
+      "name": "التحقق من وجود رد",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [1050, 400]
+    }
+  ],
+  "connections": {
+    "Webhook - استقبال الرسائل": {
+      "main": [
+        [
+          {
+            "node": "تصفية الرسائل النصية",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "تصفية الرسائل النصية": {
+      "main": [
+        [
+          {
+            "node": "إعداد البيانات لـ Gemini",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "إعداد البيانات لـ Gemini": {
+      "main": [
+        [
+          {
+            "node": "Gemini API - توليد الرد",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini API - توليد الرد": {
+      "main": [
+        [
+          {
+            "node": "معالجة رد Gemini",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "معالجة رد Gemini": {
+      "main": [
+        [
+          {
+            "node": "التحقق من وجود رد",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "التحقق من وجود رد": {
+      "main": [
+        [
+          {
+            "node": "إرسال الرد عبر UltraMsg",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "إرسال الرد عبر UltraMsg": {
+      "main": [
+        [
+          {
+            "node": "Webhook Response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "staticData": null,
+  "tags": [],
+  "triggerCount": 1,
+  "updatedAt": "2025-01-27T00:00:00.000Z",
+  "versionId": "2"
+}
+
+
